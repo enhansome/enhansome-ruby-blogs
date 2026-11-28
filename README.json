@@ -98,7 +98,7 @@
             "language": null,
             "license": null,
             "last_commit": "2024-08-05T10:05:56Z",
-            "open_issues": 42,
+            "open_issues": 43,
             "owner": "jkup",
             "repo": "awesome-personal-blogs",
             "stars": 3136,
@@ -207,10 +207,10 @@
             "language": null,
             "license": null,
             "last_commit": "2024-01-02T22:59:20Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "gendotnew",
             "repo": "blogs",
-            "stars": 533,
+            "stars": 532,
             "topics": [
               "awesome",
               "awesome-list",
@@ -234,7 +234,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-02T07:13:37Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "endymion1818",
             "repo": "awesome-developer-blogs",
             "stars": 143,
@@ -433,7 +433,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:57:13.462Z",
+    "last_updated": "2026-11-28T15:47:46.535Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Awesome Ruby Blogs and Newsletters for Ruby Developers and Newbies",
