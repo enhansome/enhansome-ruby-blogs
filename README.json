@@ -16,7 +16,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-17T08:46:42Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "markets",
             "repo": "awesome-ruby",
             "stars": 14192,
@@ -433,7 +433,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:50:31.544Z",
+    "last_updated": "2026-11-30T19:41:21.910Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Awesome Ruby Blogs and Newsletters for Ruby Developers and Newbies",
