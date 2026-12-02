@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "markets",
             "repo": "awesome-ruby",
-            "stars": 14192,
+            "stars": 14191,
             "topics": [
               "awesome",
               "awesome-list",
@@ -101,7 +101,7 @@
             "open_issues": 43,
             "owner": "jkup",
             "repo": "awesome-personal-blogs",
-            "stars": 3136,
+            "stars": 3135,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:08.658Z"
@@ -433,7 +433,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:41:21.910Z",
+    "last_updated": "2026-12-02T03:27:56.394Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Awesome Ruby Blogs and Newsletters for Ruby Developers and Newbies",
@@ -445,7 +445,7 @@
       "open_issues": 0,
       "owner": "Yegorov",
       "repo": "awesome-ruby-blogs",
-      "stars": 414,
+      "stars": 415,
       "topics": [
         "awesome",
         "awesome-list",
